@@ -1,0 +1,22 @@
+{
+  "name": "spares-sdk",
+  "version": "1.0.0",
+  "description": "Spares SDK: a minimalistic MERN boilerplate with frontend + backend pre-configured.",
+  "main": "backend/src/server.js",
+  "type": "module",
+  "scripts": {
+    "install": "npm install --prefix frontend && npm install --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "start:frontend": "npm run preview --prefix frontend",
+    "start:backend": "npm start --prefix backend"
+  },
+  "author": "Dheeraj",
+  "license": "MIT",
+  "keywords": ["mern", "boilerplate", "sdk", "react", "express", "spares"],
+  "files": [
+    "frontend",
+    "backend",
+    "README.md"
+  ]
+}

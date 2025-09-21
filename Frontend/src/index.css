@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.noscrollbar {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;     
+}
+
+.noscrollbar::-webkit-scrollbar {
+  display: none;             
+}
